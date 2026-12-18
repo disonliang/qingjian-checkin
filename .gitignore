@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# 构建产物
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 日志与临时文件
+*.log
+*.hprof

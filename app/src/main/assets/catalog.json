@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "entries": [
+    { "id": "smzdm", "name": "什么值得买", "category": "电商", "pkg": "com.smzdm.client.android", "uri": "smzdm://", "hint": "签到在「我的」页" },
+    { "id": "jd", "name": "京东", "category": "电商", "pkg": "com.jingdong.app.mall", "uri": "openapp.jdmobile://", "hint": "首页 → 我的 → 签到领京豆" },
+    { "id": "taobao", "name": "淘宝", "category": "电商", "pkg": "com.taobao.taobao", "uri": "taobao://", "hint": "首页 → 签到领红包" },
+    { "id": "pdd", "name": "拼多多", "category": "电商", "pkg": "com.xunmeng.pinduoduo", "uri": "pinduoduo://com.xunmeng.pinduoduo/", "hint": "首页 → 签到领现金" },
+    { "id": "xianyu", "name": "闲鱼", "category": "电商", "pkg": "com.taobao.idlefish", "uri": "fleamarket://", "hint": "闲鱼币签到在「我的」" },
+    { "id": "alipay", "name": "支付宝", "category": "支付", "pkg": "com.eg.android.AlipayGphone", "uri": "", "hint": "首页 → 更多 → 签到/积分" },
+    { "id": "meituan", "name": "美团", "category": "生活", "pkg": "com.sankuai.meituan", "uri": "imeituan://www.meituan.com/", "hint": "我的 → 签到" },
+    { "id": "eleme", "name": "饿了么", "category": "生活", "pkg": "me.ele", "uri": "eleme://", "hint": "我的 → 签到" },
+    { "id": "ctrip", "name": "携程", "category": "出行", "pkg": "ctrip.android.view", "uri": "ctrip://", "hint": "我的 → 签到" },
+    { "id": "rail12306", "name": "铁路12306", "category": "出行", "pkg": "com.MobileTicket", "uri": "", "hint": "首页 → 我的 → 积分签到" },
+    { "id": "amap", "name": "高德地图", "category": "出行", "pkg": "com.autonavi.minimap", "uri": "androidamap://", "hint": "我的 → 签到" },
+    { "id": "weibo", "name": "微博", "category": "内容", "pkg": "com.sina.weibo", "uri": "sinaweibo://", "hint": "我的 → 签到" },
+    { "id": "douyin", "name": "抖音", "category": "内容", "pkg": "com.ss.android.ugc.aweme", "uri": "snssdk1128://", "hint": "我 → 日常/签到" },
+    { "id": "bili", "name": "哔哩哔哩", "category": "内容", "pkg": "tv.danmaku.bili", "uri": "bilibili://", "hint": "我的 → 每日签到" },
+    { "id": "zhihu", "name": "知乎", "category": "内容", "pkg": "com.zhihu.android", "uri": "zhihu://", "hint": "我的 → 每日签到" },
+    { "id": "music163", "name": "网易云音乐", "category": "内容", "pkg": "com.netease.cloudmusic", "uri": "orpheus://", "hint": "我的 → 签到" },
+    { "id": "cmb", "name": "招商银行", "category": "金融", "pkg": "cmb.pb", "uri": "", "hint": "我的 → 积分/签到" },
+    { "id": "cmcc", "name": "中国移动", "category": "运营商", "pkg": "com.greenpoint.android.mc10086.activity", "uri": "", "hint": "首页 → 签到领权益" },
+    { "id": "unicom", "name": "中国联通", "category": "运营商", "pkg": "com.sinovatech.unicom.ui", "uri": "", "hint": "我的 → 签到" }
+  ]
+}
