@@ -16,8 +16,21 @@ android {
         versionName = "1.0.0"
     }
 
+    signingConfigs {
+        create("release") {
+            // 默认使用仓库内置的发布密钥（私有仓库，个人侧载用）；
+            // 想换密钥或公开仓库时，用环境变量 / GitHub Secrets 覆盖，勿把新密钥提交进公开仓。
+            storeFile = rootProject.file(System.getenv("RELEASE_KEYSTORE_PATH") ?: "keystore/qingjian-release.p12")
+            storeType = "PKCS12"
+            storePassword = System.getenv("RELEASE_KEYSTORE_PASSWORD") ?: "QingJian@2026"
+            keyAlias = System.getenv("RELEASE_KEY_ALIAS") ?: "qingjian"
+            keyPassword = System.getenv("RELEASE_KEY_PASSWORD") ?: "QingJian@2026"
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(

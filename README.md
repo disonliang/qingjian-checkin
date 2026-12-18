@@ -45,6 +45,13 @@ QingJianCheckin/
 4. 首次使用：首页空状态点「去挑选入口」→ 勾选要签的 App → 回首页点一行或底部「接力下一个」→ 在目标 App 里签完按返回 → 回来该行已自动划掉沉底；
 5. 设置页打开「每日提醒」并选时间（Android 13+ 会弹通知权限；Android 12+ 若未给精确闹钟权限，页面会有「去开启」入口）。
 
+## 怎么拿到 release APK
+
+- **自动发布**：推送 `v*` 标签（如 `git tag v1.0.0 && git push origin v1.0.0`）或手动运行 Actions 的「Release APK」，会自动构建签名的 release 包并创建 GitHub Release；在仓库 **Releases** 页下载 `qingjian-checkin-vX.Y.Z.apk`。
+- 也可以直接看 **Actions → Release APK** 的运行产物 `release-apk`。
+- 签名：`keystore/qingjian-release.p12`（PKCS12，alias `qingjian`，自签名证书有效期至 2056 年，仓库内置，供个人侧载使用）。**若仓库转为公开或商用，务必换密钥并把密钥移出仓库**（用 `RELEASE_KEYSTORE_PATH / RELEASE_KEYSTORE_PASSWORD / RELEASE_KEY_ALIAS / RELEASE_KEY_PASSWORD` 环境变量或 Secrets 覆盖）。
+- 同一密钥才能覆盖升级；卸载重装或换签名会丢本地清单与打卡记录。
+
 ## 云端清单怎么配
 
 任何能返回 JSON 的 HTTPS 地址都行（GitHub raw、Gitee raw、对象存储、自己的接口），格式与 `assets/catalog.json` 完全一致：
